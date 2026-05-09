@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلة التسوق | إليان سكين كير</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+
+<header class="header" id="header">
+    <div class="header-inner">
+        <a href="index.html" class="logo">
+            <svg class="logo-icon" viewBox="0 0 42 42" fill="none"><circle cx="21" cy="21" r="20" stroke="currentColor" stroke-width="1.5" style="color: var(--clr-primary-light)"/><path d="M21 8C21 8 14 16 14 22C14 25.866 17.134 29 21 29C24.866 29 28 25.866 28 22C28 16 21 8 21 8Z" fill="var(--clr-primary)" opacity="0.2" stroke="var(--clr-primary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="21" y="37" text-anchor="middle" font-size="5" font-family="Tajawal" fill="var(--clr-primary)" font-weight="700">ELYAN</text></svg>
+            <div class="logo-text">إليان<span>SKINCARE</span></div>
+        </a>
+        <nav class="nav-desktop">
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html">المنتجات</a>
+            <a href="about.html">قصتنا</a>
+            <a href="blog.html">المدونة</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+        <div class="header-actions">
+            <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الداكن">
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            </button>
+            <a href="order.html" class="header-action-btn" aria-label="سلة التسوق">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="القائمة"><span></span><span></span><span></span></button>
+        </div>
+    </div>
+</header>
+<div class="nav-mobile-overlay" id="navOverlay"></div>
+<nav class="nav-mobile" id="navMobile">
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>الرئيسية</a>
+    <a href="products.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>المنتجات</a>
+    <a href="about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>قصتنا</a>
+    <a href="order.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>سلة التسوق</a>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero">
+    <div class="page-hero-inner">
+        <div class="page-hero-breadcrumb">
+            <a href="index.html">الرئيسية</a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span>سلة التسوق</span>
+        </div>
+        <h1 class="page-hero-title">سلة التسوق</h1>
+        <p class="page-hero-subtitle">راجعي طلبك وأكملي عملية الشراء</p>
+    </div>
+</section>
+
+<!-- Order Content -->
+<section class="order-page">
+    <div class="order-inner">
+        <div class="cart-items" id="cartItems">
+            <!-- Loaded dynamically -->
+        </div>
+        <div class="order-summary" id="orderSummary">
+            <!-- Loaded dynamically -->
+        </div>
+    </div>
+</section>
+
+<div class="toast-container" id="toastContainer"></div>
+<button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+</button>
+
+<script src="js/app.js"></script>
+</body>
+</html>

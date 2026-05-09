@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المدونة | إليان سكين كير</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+
+<header class="header" id="header">
+    <div class="header-inner">
+        <a href="index.html" class="logo">
+            <svg class="logo-icon" viewBox="0 0 42 42" fill="none"><circle cx="21" cy="21" r="20" stroke="currentColor" stroke-width="1.5" style="color: var(--clr-primary-light)"/><path d="M21 8C21 8 14 16 14 22C14 25.866 17.134 29 21 29C24.866 29 28 25.866 28 22C28 16 21 8 21 8Z" fill="var(--clr-primary)" opacity="0.2" stroke="var(--clr-primary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="21" y="37" text-anchor="middle" font-size="5" font-family="Tajawal" fill="var(--clr-primary)" font-weight="700">ELYAN</text></svg>
+            <div class="logo-text">إليان<span>SKINCARE</span></div>
+        </a>
+        <nav class="nav-desktop">
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html">المنتجات</a>
+            <a href="about.html">قصتنا</a>
+            <a href="blog.html" class="active">المدونة</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+        <div class="header-actions">
+            <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الداكن">
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            </button>
+            <a href="order.html" class="header-action-btn" aria-label="سلة التسوق">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="القائمة"><span></span><span></span><span></span></button>
+        </div>
+    </div>
+</header>
+<div class="nav-mobile-overlay" id="navOverlay"></div>
+<nav class="nav-mobile" id="navMobile">
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>الرئيسية</a>
+    <a href="products.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>المنتجات</a>
+    <a href="about.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>قصتنا</a>
+    <a href="blog.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>المدونة</a>
+    <a href="order.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>سلة التسوق</a>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero">
+    <div class="page-hero-inner">
+        <div class="page-hero-breadcrumb">
+            <a href="index.html">الرئيسية</a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span>المدونة</span>
+        </div>
+        <h1 class="page-hero-title">المدونة و<span style="color:var(--clr-primary)">مراجعات البلوجرز</span></h1>
+        <p class="page-hero-subtitle">نصائح العناية بالبشرة وتجارب حقيقية من أشهر البلوجرز في مصر</p>
+    </div>
+</section>
+
+<!-- Blog Content -->
+<section class="section">
+    <div class="section-container">
+        <div class="blog-grid">
+            <!-- Blog Post 1 -->
+            <article class="blog-card reveal stagger-1">
+                <div class="blog-card-image">
+                    <img src="https://images.pexels.com/photos/19724489/pexels-photo-19724489.jpeg?auto=compress&cs=tinysrgb&w=600" alt="روتين العناية بالبشرة الدهنية" loading="lazy">
+                </div>
+                <div class="blog-card-body">
+                    <div class="blog-card-meta">
+                        <span class="blog-tag">العناية بالبشرة</span>
+                        <span>15 مارس 2026</span>
+                    </div>
+                    <h3 class="blog-card-title"><a href="#">أفضل 5 خطوات للعناية بالبشرة الدهنية في الصيف</a></h3>
+                    <p class="blog-card-excerpt">البشرة الدهنية محتاجة عناية خاصة خصوصاً في فصل الصيف. اكتشفي الروتين المثالي مع منتجات إليان الطبيعية للتحكم في الإفرازات الدهنية والحفاظ على بشرة مشرقة.</p>
+                    <div class="blog-card-author">
+                        <img src="https://images.pexels.com/photos/7818058/pexels-photo-7818058.jpeg?auto=compress&cs=tinysrgb&w=60" alt="د. مريم فتحي">
+                        <div>
+                            <div class="author-name">د. مريم فتحي</div>
+                            <div class="author-date">أخصائية جلدية</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Blog Post 2 -->
+            <article class="blog-card reveal stagger-2">
+                <div class="blog-card-image">
+                    <img src="https://images.pexels.com/photos/4841231/pexels-photo-4841231.jpeg?auto=compress&cs=tinysrgb&w=600" alt="مراجعة بلوجر" loading="lazy">
+                </div>
+                <div class="blog-card-body">
+                    <div class="blog-card-meta">
+                        <span class="blog-tag">مراجعة بلوجر</span>
+                        <span>10 مارس 2026</span>
+                    </div>
+                    <h3 class="blog-card-title"><a href="#">مراجعة نورا أحمد: تجربتي مع سيروم فيتامين سي من إليان</a></h3>
+                    <p class="blog-card-excerpt">جربت سيروم فيتامين سي المركز من إليان لمدة شهر كامل. النتيجة كانت مذهلة! البقع الداكنة قلت بشكل ملحوظ وبشرتي بقت أكثر إشراقاً ونضارة.</p>
+                    <div class="blog-card-author">
+                        <img src="https://images.pexels.com/photos/4841529/pexels-photo-4841529.jpeg?auto=compress&cs=tinysrgb&w=60" alt="نورا أحمد">
+                        <div>
+                            <div class="author-name">نورا أحمد</div>
+                            <div class="author-date">بلوجر جمال • 250K متابع</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Blog Post 3 -->
+            <article class="blog-card reveal stagger-3">
+                <div class="blog-card-image">
+                    <img src="https://images.pexels.com/photos/5205809/pexels-photo-5205809.jpeg?auto=compress&cs=tinysrgb&w=600" alt="فوائد الفحم النشط" loading="lazy">
+                </div>
+                <div class="blog-card-body">
+                    <div class="blog-card-meta">
+                        <span class="blog-tag">مكونات طبيعية</span>
+                        <span>5 مارس 2026</span>
+                    </div>
+                    <h3 class="blog-card-title"><a href="#">فوائد الفحم النشط المذهلة للبشرة الدهنية</a></h3>
+                    <p class="blog-card-excerpt">الفحم النشط من أقوى المكونات الطبيعية لتنظيف البشرة الدهنية. تعرفي على كيفية عمله وليه هو المكون الأساسي في غسول إليان للبشرة الدهنية.</p>
+                    <div class="blog-card-author">
+                        <img src="https://images.pexels.com/photos/5205817/pexels-photo-5205817.jpeg?auto=compress&cs=tinysrgb&w=60" alt="فريق إليان">
+                        <div>
+                            <div class="author-name">فريق إليان</div>
+                            <div class="author-date">قسم البحث والتطوير</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Blog Post 4 -->
+            <article class="blog-card reveal stagger-1">
+                <div class="blog-card-image">
+                    <img src="https://images.pexels.com/photos/8490182/pexels-photo-8490182.jpeg?auto=compress&cs=tinysrgb&w=600" alt="واقي الشمس" loading="lazy">
+                </div>
+                <div class="blog-card-body">
+                    <div class="blog-card-meta">
+                        <span class="blog-tag">نصائح</span>
+                        <span>28 فبراير 2026</span>
+                    </div>
+                    <h3 class="blog-card-title"><a href="#">ليه واقي الشمس أهم خطوة في روتينك؟</a></h3>
+                    <p class="blog-card-excerpt">واقي الشمس مش بس للصيف! اكتشفي ليه هو الخطوة الأهم في أي روتين عناية بالبشرة وإزاي تختاري الواقي المناسب لنوع بشرتك.</p>
+                    <div class="blog-card-author">
+                        <img src="https://images.pexels.com/photos/9748718/pexels-photo-9748718.jpeg?auto=compress&cs=tinysrgb&w=60" alt="سارة محمود">
+                        <div>
+                            <div class="author-name">سارة محمود</div>
+                            <div class="author-date">بلوجر عناية بالبشرة • 180K متابع</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Blog Post 5 -->
+            <article class="blog-card reveal stagger-2">
+                <div class="blog-card-image">
+                    <img src="https://images.pexels.com/photos/7797450/pexels-photo-7797450.jpeg?auto=compress&cs=tinysrgb&w=600" alt="زيت الأرجان" loading="lazy">
+                </div>
+                <div class="blog-card-body">
+                    <div class="blog-card-meta">
+                        <span class="blog-tag">مكونات طبيعية</span>
+                        <span>20 فبراير 2026</span>
+                    </div>
+                    <h3 class="blog-card-title"><a href="#">زيت الأرجان: الذهب السائل لبشرتك وشعرك</a></h3>
+                    <p class="blog-card-excerpt">اكتشفي فوائد زيت الأرجان المغربي النقي وكيف يمكن أن يغير بشرتك وشعرك. من الترطيب العميق لمحاربة التجاعيد، زيت الأرجان هو سلاحك السري.</p>
+                    <div class="blog-card-author">
+                        <img src="https://images.pexels.com/photos/4113898/pexels-photo-4113898.jpeg?auto=compress&cs=tinysrgb&w=60" alt="ريم خالد">
+                        <div>
+                            <div class="author-name">ريم خالد</div>
+                            <div class="author-date">بلوجر لايفستايل • 320K متابع</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Blog Post 6 -->
+            <article class="blog-card reveal stagger-3">
+                <div class="blog-card-image">
+                    <img src="https://images.pexels.com/photos/5205817/pexels-photo-5205817.jpeg?auto=compress&cs=tinysrgb&w=600" alt="ماسك الطين" loading="lazy">
+                </div>
+                <div class="blog-card-body">
+                    <div class="blog-card-meta">
+                        <span class="blog-tag">مراجعة بلوجر</span>
+                        <span>14 فبراير 2026</span>
+                    </div>
+                    <h3 class="blog-card-title"><a href="#">تجربتي مع ماسك الطين المغربي من إليان - ريم خالد</a></h3>
+                    <p class="blog-card-excerpt">من أكتر المنتجات اللي حبيتها! ماسك الطين المغربي بيعمل تنظيف عميق للمسام وبيخلي البشرة ناعمة زي الحرير. تعالوا أحكيلكم تجربتي الكاملة.</p>
+                    <div class="blog-card-author">
+                        <img src="https://images.pexels.com/photos/9206604/pexels-photo-9206604.jpeg?auto=compress&cs=tinysrgb&w=60" alt="ريم خالد">
+                        <div>
+                            <div class="author-name">دينا عمر</div>
+                            <div class="author-date">صانعة محتوى • 150K متابع</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="cta-inner">
+        <div class="cta-box reveal-scale">
+            <div class="cta-content">
+                <h2 class="cta-title">هل أنتِ بلوجر؟ تعاوني معنا! ✨</h2>
+                <p class="cta-desc">نحب نتعاون مع صناع المحتوى والبلوجرز. إذا كنتِ مهتمة بتجربة منتجاتنا ومشاركة رأيك الصادق، تواصلي معنا!</p>
+                <a href="contact.html" class="btn btn-gold btn-lg">تواصلي معنا</a>
+            </div>
+            <div class="cta-image">
+                <img src="https://images.pexels.com/photos/4841231/pexels-photo-4841231.jpeg?auto=compress&cs=tinysrgb&w=600" alt="تعاون بلوجرز" loading="lazy">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <svg class="logo-icon" viewBox="0 0 42 42" fill="none"><circle cx="21" cy="21" r="20" stroke="currentColor" stroke-width="1.5" style="color: var(--clr-primary-light)"/><path d="M21 8C21 8 14 16 14 22C14 25.866 17.134 29 21 29C24.866 29 28 25.866 28 22C28 16 21 8 21 8Z" fill="var(--clr-primary)" opacity="0.2" stroke="var(--clr-primary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="21" y="37" text-anchor="middle" font-size="5" font-family="Tajawal" fill="var(--clr-primary)" font-weight="700">ELYAN</text></svg>
+                    <div class="logo-text">إليان<span>SKINCARE</span></div>
+                </a>
+                <p>شركة مصرية متخصصة في تصنيع منتجات طبيعية للعناية بالبشرة.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="انستغرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                    <a href="#" aria-label="فيسبوك"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                    <a href="https://wa.me/201234567890" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.625-1.472A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.174 0-4.194-.596-5.934-1.632l-.424-.253-2.742.874.873-2.664-.277-.44A9.78 9.78 0 012.182 12c0-5.423 4.395-9.818 9.818-9.818S21.818 6.577 21.818 12s-4.395 9.818-9.818 9.818z"/></svg></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="footer-title">روابط سريعة</h4>
+                <div class="footer-links"><a href="index.html">الرئيسية</a><a href="products.html">المنتجات</a><a href="about.html">قصتنا</a><a href="blog.html">المدونة</a><a href="contact.html">تواصل معنا</a></div>
+            </div>
+            <div>
+                <h4 class="footer-title">الفئات</h4>
+                <div class="footer-links"><a href="products.html?category=oily">البشرة الدهنية</a><a href="products.html?category=combination">البشرة المختلطة</a><a href="products.html?category=dry">البشرة الجافة</a><a href="products.html?category=all">جميع الأنواع</a></div>
+            </div>
+            <div class="footer-newsletter">
+                <h4 class="footer-title">النشرة البريدية</h4>
+                <p>اشتركي ليصلك كل جديد</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('تم الاشتراك بنجاح! ✨', 'success');"><input type="email" placeholder="بريدك الإلكتروني" required><button type="submit">اشتراك</button></form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 إليان سكين كير. جميع الحقوق محفوظة.</span>
+            <div class="footer-payments"><span>💳 فيزا</span><span>💰 كاش</span><span>📱 فودافون كاش</span></div>
+        </div>
+    </div>
+</footer>
+
+<div class="toast-container" id="toastContainer"></div>
+<button class="back-to-top" id="backToTop" aria-label="العودة للأعلى"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
+<div class="whatsapp-float"><a href="https://wa.me/201234567890" class="whatsapp-btn" target="_blank" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.625-1.472A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.174 0-4.194-.596-5.934-1.632l-.424-.253-2.742.874.873-2.664-.277-.44A9.78 9.78 0 012.182 12c0-5.423 4.395-9.818 9.818-9.818S21.818 6.577 21.818 12s-4.395 9.818-9.818 9.818z"/></svg></a></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

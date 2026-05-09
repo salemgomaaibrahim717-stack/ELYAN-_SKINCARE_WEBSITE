@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="إليان سكين كير - منتجات طبيعية للعناية بالبشرة، تصنيع مصري 100%. علاج مشاكل البشرة الدهنية والمختلطة بمكونات طبيعية.">
+    <title>إليان سكين كير | Elyan Skincare - منتجات طبيعية للبشرة</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+
+<!-- ===== LOADER ===== -->
+<div class="loader-wrapper" id="loader">
+    <div class="loader-logo">ELYAN <span>✦</span></div>
+    <div class="loader-spinner"></div>
+    <div class="loader-text">SKINCARE</div>
+    <div class="loader-progress">
+        <div class="loader-progress-bar"></div>
+    </div>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+    <div class="header-inner">
+        <a href="index.html" class="logo">
+            <svg class="logo-icon" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="21" cy="21" r="20" stroke="currentColor" stroke-width="1.5" style="color: var(--clr-primary-light)"/>
+                <path d="M21 8C21 8 14 16 14 22C14 25.866 17.134 29 21 29C24.866 29 28 25.866 28 22C28 16 21 8 21 8Z" fill="var(--clr-primary)" opacity="0.2" stroke="var(--clr-primary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M21 14V24" stroke="var(--clr-primary)" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
+                <path d="M18 19L21 16L24 19" stroke="var(--clr-primary)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+                <text x="21" y="37" text-anchor="middle" font-size="5" font-family="Tajawal" fill="var(--clr-primary)" font-weight="700">ELYAN</text>
+            </svg>
+            <div class="logo-text">
+                إليان
+                <span>SKINCARE</span>
+            </div>
+        </a>
+
+        <nav class="nav-desktop">
+            <a href="index.html" class="active">الرئيسية</a>
+            <a href="products.html">المنتجات</a>
+            <a href="about.html">قصتنا</a>
+            <a href="blog.html">المدونة</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الداكن">
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            </button>
+
+            <a href="order.html" class="header-action-btn" aria-label="سلة التسوق">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </a>
+
+            <button class="hamburger" id="hamburger" aria-label="القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- Mobile Nav -->
+<div class="nav-mobile-overlay" id="navOverlay"></div>
+<nav class="nav-mobile" id="navMobile">
+    <a href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        الرئيسية
+    </a>
+    <a href="products.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+        المنتجات
+    </a>
+    <a href="about.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+        قصتنا
+    </a>
+    <a href="blog.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+        المدونة
+    </a>
+    <a href="contact.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+        تواصل معنا
+    </a>
+    <a href="order.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+        سلة التسوق
+    </a>
+</nav>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero" id="hero">
+    <div class="hero-bg">
+        <div class="hero-bg-gradient"></div>
+        <div class="hero-float-element"></div>
+        <div class="hero-float-element"></div>
+        <div class="hero-float-element"></div>
+    </div>
+
+    <div class="hero-inner">
+        <div class="hero-content reveal">
+            <div class="hero-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                منتجات طبيعية 100% • صناعة مصرية
+            </div>
+
+            <h1 class="hero-title">
+                بشرتك تستحق
+                <span class="highlight">العناية الطبيعية</span>
+                <span class="line-elegant">The Natural Beauty</span>
+            </h1>
+
+            <p class="hero-desc">
+                اكتشفي مجموعة إليان للعناية بالبشرة المصنوعة من أجود المكونات الطبيعية. حلول فعّالة لمشاكل البشرة الدهنية والمختلطة بتركيبات مدروسة بعناية.
+            </p>
+
+            <div class="hero-actions">
+                <a href="products.html" class="btn btn-primary btn-lg">
+                    تصفح المنتجات
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                </a>
+                <a href="about.html" class="btn btn-ghost">
+                    قصتنا
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="hero-stat-item">
+                    <div class="hero-stat-number">50+</div>
+                    <div class="hero-stat-label">منتج طبيعي</div>
+                </div>
+                <div class="hero-stat-item">
+                    <div class="hero-stat-number">15K+</div>
+                    <div class="hero-stat-label">عميل سعيد</div>
+                </div>
+                <div class="hero-stat-item">
+                    <div class="hero-stat-number">4.9</div>
+                    <div class="hero-stat-label">تقييم العملاء</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual reveal-left">
+            <div class="hero-floating-card">
+                <div class="float-rating">★★★★★</div>
+                <div class="float-label">الأكثر مبيعاً</div>
+                <div class="float-sub">سيروم فيتامين سي</div>
+            </div>
+            <div class="hero-floating-card">
+                <div class="float-rating">♥ 2.4K</div>
+                <div class="float-label">إعجاب</div>
+                <div class="float-sub">هذا الأسبوع</div>
+            </div>
+            <div class="hero-image-main">
+                <img src="https://images.pexels.com/photos/4841529/pexels-photo-4841529.jpeg?auto=compress&cs=tinysrgb&w=800" alt="منتجات إليان للعناية بالبشرة" loading="eager">
+            </div>
+            <div class="hero-image-badge">
+                <div class="badge-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                </div>
+                <div class="badge-text">
+                    مكونات طبيعية
+                    <span>خالية من البارابين والسلفات</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== MARQUEE (Ingredients) ===== -->
+<div class="marquee-section">
+    <div class="marquee-track">
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c4-4 8-7.5 8-12a8 8 0 10-16 0c0 4.5 4 8 8 12z"/></svg>
+            فيتامين سي
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v12M6 12h12"/></svg>
+            حمض الهيالورونيك
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            النياسيناميد
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c4-4 8-7.5 8-12a8 8 0 10-16 0c0 4.5 4 8 8 12z"/></svg>
+            زيت الأرجان
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v12M6 12h12"/></svg>
+            ماء الورد
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            زبدة الشيا
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c4-4 8-7.5 8-12a8 8 0 10-16 0c0 4.5 4 8 8 12z"/></svg>
+            الصبار الطبيعي
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v12M6 12h12"/></svg>
+            الكركم
+        </div>
+        <!-- Duplicate for infinite scroll -->
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c4-4 8-7.5 8-12a8 8 0 10-16 0c0 4.5 4 8 8 12z"/></svg>
+            فيتامين سي
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v12M6 12h12"/></svg>
+            حمض الهيالورونيك
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            النياسيناميد
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c4-4 8-7.5 8-12a8 8 0 10-16 0c0 4.5 4 8 8 12z"/></svg>
+            زيت الأرجان
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v12M6 12h12"/></svg>
+            ماء الورد
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            زبدة الشيا
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c4-4 8-7.5 8-12a8 8 0 10-16 0c0 4.5 4 8 8 12z"/></svg>
+            الصبار الطبيعي
+        </div>
+        <div class="marquee-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v12M6 12h12"/></svg>
+            الكركم
+        </div>
+    </div>
+</div>
+
+<!-- ===== FEATURED PRODUCTS ===== -->
+<section class="section" id="products">
+    <div class="section-container">
+        <div class="section-header reveal">
+            <div class="section-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                الأكثر مبيعاً
+            </div>
+            <h2 class="section-title">منتجاتنا <span class="highlight">المميزة</span></h2>
+            <p class="section-subtitle">تركيبات طبيعية مصممة بعناية لتلبية احتياجات بشرتك وتمنحك النضارة والإشراق</p>
+        </div>
+
+        <div class="products-grid" id="featuredProducts">
+            <!-- Products loaded dynamically -->
+        </div>
+
+        <div style="text-align: center; margin-top: var(--space-3xl);" class="reveal">
+            <a href="products.html" class="btn btn-outline">
+                عرض كل المنتجات
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== WHY ELYAN (Features) ===== -->
+<section class="section" style="background: var(--clr-bg-alt);">
+    <div class="section-container">
+        <div class="section-header reveal">
+            <div class="section-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                لماذا إليان؟
+            </div>
+            <h2 class="section-title">ما يميزنا عن <span class="highlight">الآخرين</span></h2>
+            <p class="section-subtitle">نؤمن بأن البشرة تستحق الأفضل، لذلك نقدم منتجات بأعلى معايير الجودة</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card reveal stagger-1">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c4-4 8-7.5 8-12a8 8 0 10-16 0c0 4.5 4 8 8 12z"/></svg>
+                </div>
+                <h3 class="feature-title">مكونات طبيعية 100%</h3>
+                <p class="feature-desc">نستخدم فقط المكونات الطبيعية النقية من أفضل المصادر المحلية والعالمية</p>
+            </div>
+
+            <div class="feature-card reveal stagger-2">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                </div>
+                <h3 class="feature-title">مختبرة إكلينيكياً</h3>
+                <p class="feature-desc">جميع منتجاتنا تخضع لاختبارات صارمة لضمان الفعالية والأمان على بشرتك</p>
+            </div>
+
+            <div class="feature-card reveal stagger-3">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                </div>
+                <h3 class="feature-title">توصيل سريع</h3>
+                <p class="feature-desc">نوصل طلبك لباب بيتك في أسرع وقت ممكن لجميع محافظات مصر</p>
+            </div>
+
+            <div class="feature-card reveal stagger-4">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                </div>
+                <h3 class="feature-title">خالية من المواد الضارة</h3>
+                <p class="feature-desc">لا بارابين، لا سلفات، لا عطور صناعية. بشرتك في أيدٍ أمينة</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CATEGORIES ===== -->
+<section class="section">
+    <div class="section-container">
+        <div class="section-header reveal">
+            <div class="section-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                الفئات
+            </div>
+            <h2 class="section-title">تسوقي حسب <span class="highlight">نوع بشرتك</span></h2>
+            <p class="section-subtitle">اختاري المنتجات المناسبة لنوع بشرتك للحصول على أفضل النتائج</p>
+        </div>
+
+        <div class="categories-grid">
+            <a href="products.html?category=oily" class="category-card reveal stagger-1">
+                <img src="https://images.pexels.com/photos/5205809/pexels-photo-5205809.jpeg?auto=compress&cs=tinysrgb&w=600" alt="البشرة الدهنية" loading="lazy">
+                <div class="category-card-overlay">
+                    <h3 class="category-card-title">البشرة الدهنية</h3>
+                    <span class="category-card-count">8 منتجات</span>
+                </div>
+                <div class="category-card-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                </div>
+            </a>
+            <a href="products.html?category=combination" class="category-card reveal stagger-2">
+                <img src="https://images.pexels.com/photos/4841231/pexels-photo-4841231.jpeg?auto=compress&cs=tinysrgb&w=600" alt="البشرة المختلطة" loading="lazy">
+                <div class="category-card-overlay">
+                    <h3 class="category-card-title">البشرة المختلطة</h3>
+                    <span class="category-card-count">6 منتجات</span>
+                </div>
+                <div class="category-card-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                </div>
+            </a>
+            <a href="products.html?category=all" class="category-card reveal stagger-3">
+                <img src="https://images.pexels.com/photos/7797450/pexels-photo-7797450.jpeg?auto=compress&cs=tinysrgb&w=600" alt="جميع أنواع البشرة" loading="lazy">
+                <div class="category-card-overlay">
+                    <h3 class="category-card-title">جميع أنواع البشرة</h3>
+                    <span class="category-card-count">12 منتج</span>
+                </div>
+                <div class="category-card-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SKINCARE ROUTINE ===== -->
+<section class="section" style="background: var(--clr-bg-alt);">
+    <div class="section-container">
+        <div class="section-header reveal">
+            <div class="section-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                روتينك اليومي
+            </div>
+            <h2 class="section-title">روتين العناية <span class="highlight">بالبشرة</span></h2>
+            <p class="section-subtitle">اتبعي الخطوات الصحيحة للعناية ببشرتك مع منتجات إليان</p>
+        </div>
+
+        <div class="routine-steps reveal">
+            <div class="routine-step">
+                <div class="routine-step-number">1</div>
+                <div>
+                    <div class="routine-step-title">التنظيف</div>
+                    <div class="routine-step-desc">غسول الوجه بالفحم النشط لتنظيف عميق</div>
+                </div>
+            </div>
+            <div class="routine-step">
+                <div class="routine-step-number">2</div>
+                <div>
+                    <div class="routine-step-title">التونر</div>
+                    <div class="routine-step-desc">تونر الورد والنياسيناميد لتوازن البشرة</div>
+                </div>
+            </div>
+            <div class="routine-step">
+                <div class="routine-step-number">3</div>
+                <div>
+                    <div class="routine-step-title">السيروم</div>
+                    <div class="routine-step-desc">سيروم فيتامين سي أو حمض الهيالورونيك</div>
+                </div>
+            </div>
+            <div class="routine-step">
+                <div class="routine-step-number">4</div>
+                <div>
+                    <div class="routine-step-title">الترطيب</div>
+                    <div class="routine-step-desc">كريم مرطب بالصبار الطبيعي</div>
+                </div>
+            </div>
+            <div class="routine-step">
+                <div class="routine-step-number">5</div>
+                <div>
+                    <div class="routine-step-title">الحماية</div>
+                    <div class="routine-step-desc">واقي شمس SPF50 صباحاً</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TESTIMONIALS / BLOGGERS ===== -->
+<section class="section" id="testimonials">
+    <div class="section-container">
+        <div class="section-header reveal">
+            <div class="section-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                آراء البلوجرز
+            </div>
+            <h2 class="section-title">ماذا يقول <span class="highlight">البلوجرز</span> عنا؟</h2>
+            <p class="section-subtitle">تعرفي على تجارب أشهر بلوجرز الجمال مع منتجات إليان</p>
+        </div>
+
+        <div class="testimonials-wrapper reveal">
+            <div class="testimonials-track" id="testimonialsTrack">
+                <div class="testimonial-card">
+                    <svg class="testimonial-quote-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                    <p class="testimonial-text">جربت سيروم فيتامين سي من إليان وبجد الفرق واضح جداً! بشرتي بقت أكثر إشراقاً وموحدة اللون. من أفضل المنتجات المصرية اللي استخدمتها.</p>
+                    <div class="testimonial-author">
+                        <img class="testimonial-avatar" src="https://images.pexels.com/photos/7818058/pexels-photo-7818058.jpeg?auto=compress&cs=tinysrgb&w=100" alt="نورا أحمد">
+                        <div>
+                            <div class="testimonial-name">نورا أحمد</div>
+                            <div class="testimonial-role">بلوجر جمال • 250K متابع</div>
+                            <div class="testimonial-rating">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <svg class="testimonial-quote-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                    <p class="testimonial-text">ماسك الطين المغربي حياتي! بجد بيعمل تنظيف عميق للمسام من أول استخدام. كمان ريحته حلوة جداً والتركيبة لطيفة على البشرة.</p>
+                    <div class="testimonial-author">
+                        <img class="testimonial-avatar" src="https://images.pexels.com/photos/4841231/pexels-photo-4841231.jpeg?auto=compress&cs=tinysrgb&w=100" alt="سارة محمود">
+                        <div>
+                            <div class="testimonial-name">سارة محمود</div>
+                            <div class="testimonial-role">بلوجر عناية بالبشرة • 180K متابع</div>
+                            <div class="testimonial-rating">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <svg class="testimonial-quote-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                    <p class="testimonial-text">كنت بعاني من البشرة الدهنية والحبوب، وبعد ما استخدمت غسول الفحم النشط + التونر بقت بشرتي أحسن بكتير. منتجات إليان هي الأفضل بلا منازع!</p>
+                    <div class="testimonial-author">
+                        <img class="testimonial-avatar" src="https://images.pexels.com/photos/5205817/pexels-photo-5205817.jpeg?auto=compress&cs=tinysrgb&w=100" alt="ريم خالد">
+                        <div>
+                            <div class="testimonial-name">ريم خالد</div>
+                            <div class="testimonial-role">بلوجر لايفستايل • 320K متابع</div>
+                            <div class="testimonial-rating">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <svg class="testimonial-quote-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                    <p class="testimonial-text">واقي الشمس من إليان بجد خرافي! خفيف جداً على البشرة ومش دهني. بستخدمه كل يوم وبحس إن بشرتي محمية تماماً.</p>
+                    <div class="testimonial-author">
+                        <img class="testimonial-avatar" src="https://images.pexels.com/photos/8490182/pexels-photo-8490182.jpeg?auto=compress&cs=tinysrgb&w=100" alt="دينا عمر">
+                        <div>
+                            <div class="testimonial-name">دينا عمر</div>
+                            <div class="testimonial-role">صانعة محتوى • 150K متابع</div>
+                            <div class="testimonial-rating">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-controls">
+                <button class="swiper-btn" id="testimPrev" aria-label="السابق">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+                <div class="swiper-dots" id="testimDots"></div>
+                <button class="swiper-btn" id="testimNext" aria-label="التالي">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CTA BANNER ===== -->
+<section class="cta-section">
+    <div class="cta-inner">
+        <div class="cta-box reveal-scale">
+            <div class="cta-content">
+                <h2 class="cta-title">احصلي على خصم 20% على أول طلب لك!</h2>
+                <p class="cta-desc">انضمي لعائلة إليان اليوم واستمتعي بخصم حصري على طلبك الأول. بشرتك تستحق الأفضل ونحن هنا لنقدمه لك.</p>
+                <div style="display: flex; gap: var(--space-md); flex-wrap: wrap;">
+                    <a href="products.html" class="btn btn-gold btn-lg">تسوقي الآن</a>
+                    <a href="https://wa.me/201234567890" class="btn btn-outline" style="border-color: rgba(255,255,255,0.3); color: #fff;">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.625-1.472A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.174 0-4.194-.596-5.934-1.632l-.424-.253-2.742.874.873-2.664-.277-.44A9.78 9.78 0 012.182 12c0-5.423 4.395-9.818 9.818-9.818S21.818 6.577 21.818 12s-4.395 9.818-9.818 9.818z"/></svg>
+                        تواصلي معنا
+                    </a>
+                </div>
+            </div>
+            <div class="cta-image">
+                <img src="https://images.pexels.com/photos/19724489/pexels-photo-19724489.jpeg?auto=compress&cs=tinysrgb&w=600" alt="عرض إليان" loading="lazy">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <svg class="logo-icon" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="21" cy="21" r="20" stroke="currentColor" stroke-width="1.5" style="color: var(--clr-primary-light)"/>
+                        <path d="M21 8C21 8 14 16 14 22C14 25.866 17.134 29 21 29C24.866 29 28 25.866 28 22C28 16 21 8 21 8Z" fill="var(--clr-primary)" opacity="0.2" stroke="var(--clr-primary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <text x="21" y="37" text-anchor="middle" font-size="5" font-family="Tajawal" fill="var(--clr-primary)" font-weight="700">ELYAN</text>
+                    </svg>
+                    <div class="logo-text">
+                        إليان
+                        <span>SKINCARE</span>
+                    </div>
+                </a>
+                <p>شركة مصرية متخصصة في تصنيع منتجات طبيعية للعناية بالبشرة. نؤمن بأن الجمال الحقيقي يأتي من الطبيعة.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="انستغرام">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" aria-label="فيسبوك">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                    <a href="#" aria-label="تيك توك">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.23a8.28 8.28 0 0 0 4.76 1.5v-3.4a4.85 4.85 0 0 1-1-.14z"/></svg>
+                    </a>
+                    <a href="https://wa.me/201234567890" aria-label="واتساب">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.625-1.472A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.174 0-4.194-.596-5.934-1.632l-.424-.253-2.742.874.873-2.664-.277-.44A9.78 9.78 0 012.182 12c0-5.423 4.395-9.818 9.818-9.818S21.818 6.577 21.818 12s-4.395 9.818-9.818 9.818z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="footer-title">روابط سريعة</h4>
+                <div class="footer-links">
+                    <a href="index.html">الرئيسية</a>
+                    <a href="products.html">المنتجات</a>
+                    <a href="about.html">قصتنا</a>
+                    <a href="blog.html">المدونة</a>
+                    <a href="contact.html">تواصل معنا</a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="footer-title">الفئات</h4>
+                <div class="footer-links">
+                    <a href="products.html?category=oily">البشرة الدهنية</a>
+                    <a href="products.html?category=combination">البشرة المختلطة</a>
+                    <a href="products.html?category=dry">البشرة الجافة</a>
+                    <a href="products.html?category=sensitive">البشرة الحساسة</a>
+                    <a href="products.html?category=all">جميع الأنواع</a>
+                </div>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4 class="footer-title">النشرة البريدية</h4>
+                <p>اشتركي ليصلك كل جديد عن منتجاتنا وعروضنا الحصرية</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('تم الاشتراك بنجاح! ✨', 'success');">
+                    <input type="email" placeholder="بريدك الإلكتروني" required>
+                    <button type="submit">اشتراك</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 إليان سكين كير. جميع الحقوق محفوظة.</span>
+            <div class="footer-payments">
+                <span>طرق الدفع:</span>
+                <span>💳 فيزا</span>
+                <span>💰 كاش عند الاستلام</span>
+                <span>📱 فودافون كاش</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- ===== TOAST CONTAINER ===== -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+</button>
+
+<!-- ===== WHATSAPP FLOAT ===== -->
+<div class="whatsapp-float">
+    <a href="https://wa.me/201234567890" class="whatsapp-btn" target="_blank" aria-label="تواصل عبر واتساب">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.625-1.472A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.174 0-4.194-.596-5.934-1.632l-.424-.253-2.742.874.873-2.664-.277-.44A9.78 9.78 0 012.182 12c0-5.423 4.395-9.818 9.818-9.818S21.818 6.577 21.818 12s-4.395 9.818-9.818 9.818z"/></svg>
+    </a>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
